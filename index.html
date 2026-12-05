@@ -24,14 +24,71 @@
 @keyframes storagePulse{50%{box-shadow:0 8px 32px #8b9bea25;border-color:#ffffff2b}}
 @media(max-width:700px){.vault-ui{min-height:245px}.vault-top{min-height:42px}.vault-actions{gap:4px}.vault-action{padding:6px 7px;border-radius:8px}.vault-action.hide-mobile{display:none}}
 .section{padding:76px 0}.section-head{text-align:center;margin-bottom:34px}.kicker{color:#b49aff;font-size:11px;letter-spacing:2px;text-transform:uppercase}.section h2{font:600 clamp(29px,4vw,43px) 'Space Grotesk';letter-spacing:-1.5px;margin:12px 0}.section-head p{color:var(--muted);font-size:14px}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.feature{padding:24px;border:1px solid var(--line);background:var(--panel);border-radius:17px;transition:.25s}.feature:hover{transform:translateY(-5px);border-color:#b99aff55}.ficon{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:#a78bfa18;color:#c6afff;font-size:18px}.feature h3{font:600 16px 'Space Grotesk';margin:17px 0 8px}.feature p{font-size:13px;color:#a6a0b4;line-height:1.7;margin:0}.downloadbox{max-width:760px;margin:auto;padding:34px;border:1px solid #b89aff36;border-radius:22px;background:radial-gradient(ellipse at 50% 0%,#8b5cf61c,transparent 65%),#ffffff06;text-align:center;box-shadow:0 20px 80px #0005}.downloadbox h2{font:600 32px 'Space Grotesk';margin:0 0 9px}.downloadbox p{color:var(--muted);font-size:14px;line-height:1.7}.release-row{display:flex;justify-content:center;align-items:center;gap:9px;margin:20px 0;color:#c9c2d7;font-size:12px}.status{color:var(--green)}.downloadbox .btn{min-width:230px}.download-meta{margin-top:14px;color:#817a91;font-size:11px}.error{color:#ffb5bd!important}.footer{border-top:1px solid #ffffff10;padding:25px 0 35px;display:flex;justify-content:space-between;gap:15px;color:#777184;font-size:12px}.reveal{opacity:0;transform:translateY(20px);transition:opacity .7s,transform .7s}.reveal.visible{opacity:1;transform:translateY(0)}@media(max-width:700px){.navlinks{display:none}.hero{padding:76px 0 45px}h1{letter-spacing:-3px}.lead{font-size:15px}.app-preview{margin-top:52px}.mockbody{grid-template-columns:105px 1fr;min-height:205px}.sidebar{padding:12px 7px}.files{padding:15px 10px}.filegrid{grid-template-columns:repeat(2,1fr)}.filetile:nth-child(3){display:none}.features{grid-template-columns:1fr}.section{padding:55px 0}.downloadbox{padding:27px 17px}.footer{flex-direction:column;text-align:center}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+/* Seasonal Christmas theme: automatically expires on 5 January 2027 */
+body.christmas{--bg:#071f16;--panel:rgba(190,255,211,.055);--line:rgba(190,255,211,.15);--muted:#b0cbb9;--text:#fffaf0;--purple:#e7c16b;--green:#a5e8b7;background:#071f16}
+body.christmas:before{background:radial-gradient(ellipse at 8% 0%,rgba(28,139,82,.35),transparent 43%),radial-gradient(ellipse at 92% 45%,rgba(11,89,54,.28),transparent 42%),linear-gradient(135deg,#092c1d,#061b13 75%)}
+.christmas .logo{background:linear-gradient(145deg,#fff0b4,#d9a83e);box-shadow:0 0 30px #e7c16b44}
+.christmas .logo:before{content:"🎄";font-size:21px}.christmas .logo{font-size:0}
+.christmas .nav{border-bottom-color:#b8e6c51c}.christmas .navlinks{color:#b7d0bf}
+.christmas .nav-cta,.christmas .secondary{background:#ffffff09;border-color:#b8e6c52b;color:#f1f5e9}
+.christmas .orb{background:#16804d;opacity:.22}
+.christmas .eyebrow{border-color:#e7c16b55;background:#e7c16b12;color:#ffe8a7}
+.christmas .dot{background:#e7c16b;box-shadow:0 0 12px #e7c16b}
+.christmas .gradient{background:linear-gradient(100deg,#fff9e8 8%,#f4d78e 48%,#9cdbac 92%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.christmas .primary{color:#173321;background:linear-gradient(110deg,#ffe8a1,#e8bb58 58%,#f5d98b);box-shadow:0 8px 35px #e5bd6540}
+.christmas .smallnote,.christmas .footer{color:#a1b9a9}
+.christmas .app-preview{border-color:#b8e6c52b;background:linear-gradient(145deg,#d5ffe015,#ffffff04);box-shadow:0 35px 100px #0009,0 0 80px #2b9a6120}
+.christmas .feature{background:rgba(190,255,211,.055);border-color:#b8e6c526}
+.christmas .feature:hover{border-color:#e7c16b77}
+.christmas .ficon{background:#e7c16b18;color:#f3d98f}
+.christmas .downloadbox{border-color:#e7c16b55;background:radial-gradient(ellipse at 50% 0%,#2c9b5b2b,transparent 65%),#ffffff07}
+.christmas .kicker{color:#f0d18a}
+.christmas .status{color:#a5e8b7}
+.christmas .vault-ui{background:radial-gradient(ellipse at 10% 0%,#176c43 0%,transparent 49%),linear-gradient(125deg,#0c3826,#09251a 70%);color:#fffaf0}
+.christmas .vault-wordmark:before{content:"🎄";font-size:.8em;margin-right:9px}
+.christmas .vault-wordmark span{color:#ffca61}
+.christmas .vault-action{background:#ffffff0c;border-color:#d7f6df25;color:#f1f5e9}
+.christmas .vault-action.add{background:#ffca61;color:#2b210e;border-color:#ffdc8b}
+.christmas .vault-crumb{color:#b4d9c1}
+.christmas .vault-rename{color:#8fb69e;border-color:#d7f6df20}
+.christmas .vault-empty p{color:#b6d3c0}
+.christmas .vault-storage{background:#174b35;color:#c2e2cc;border-color:#d7f6df2b}
+#snow-layer{position:fixed;inset:0;z-index:50;pointer-events:none;overflow:hidden;display:none}
+.christmas #snow-layer{display:block}
+.snowflake{position:absolute;top:-24px;left:var(--x);width:var(--size);height:var(--size);border-radius:50%;background:#fff;opacity:var(--opacity);filter:blur(var(--blur));animation:snowFall var(--duration) linear var(--delay) infinite}
+@keyframes snowFall{0%{transform:translate3d(0,-5vh,0)}100%{transform:translate3d(var(--drift),110vh,0)}}
+@media(prefers-reduced-motion:reduce){.snowflake{animation:none;display:none}}
 </style></head><body>
-<header class="wrap nav"><a class="brand" href="#top"><span class="logo">Y</span> Yz Vault</a><nav class="navlinks"><a href="#features">Features</a><a href="#download">Download</a><a href="https://github.com/YzSkyy/Yz-Vault" target="_blank" rel="noreferrer">GitHub ↗</a></nav><a class="nav-cta" href="#download">Get the app ↗</a></header>
+<div id="snow-layer" aria-hidden="true"></div>\n<header class="wrap nav"><a class="brand" href="#top"><span class="logo">Y</span> Yz Vault</a><nav class="navlinks"><a href="#features">Features</a><a href="#download">Download</a><a href="https://github.com/YzSkyy/Yz-Vault" target="_blank" rel="noreferrer">GitHub ↗</a></nav><a class="nav-cta" href="#download">Get the app ↗</a></header>
 <main id="top"><section class="wrap hero"><div class="orb"></div><div class="eyebrow"><span class="dot"></span> YOUR PERSONAL FILE SPACE</div><h1><span class="gradient">Everything</span><br>in its place.</h1><p class="lead">A calm, beautiful space for your files and folders. Keep the things that matter close, organized, and right where you need them.</p><div class="actions"><a class="btn primary" href="#download">↓ &nbsp; Download Yz Vault</a><a class="btn secondary" href="https://github.com/YzSkyy/Yz-Vault" target="_blank" rel="noreferrer">View on GitHub ↗</a></div><div class="smallnote">✦ Windows app · Free download · Latest release from GitHub</div><div class="app-preview"><div class="vault-ui" aria-label="Preview of the original Yz Vault app interface"><div class="vault-top"><div class="vault-wordmark">Yz Vault<span>.</span></div><div class="vault-actions"><span class="vault-action">New folder</span><span class="vault-action add">Add files</span><span class="vault-action hide-mobile">Add a folder</span><span class="vault-action hide-mobile">Receive</span><span class="vault-action hide-mobile">Theme: classic</span></div></div><div class="vault-crumb">Vault <span class="vault-rename">Rename</span></div><div class="vault-empty"><svg class="vault-folder" viewBox="0 0 140 112" role="img" aria-label="Folder"><path d="M9 23a12 12 0 0 1 12-12h38l17 19h43a12 12 0 0 1 12 12v54a12 12 0 0 1-12 12H21A12 12 0 0 1 9 96Z" fill="#343d70"/><path d="M9 43h122v53a12 12 0 0 1-12 12H21A12 12 0 0 1 9 96Z" fill="#46538f" opacity=".82"/></svg><h3>Nothing here yet</h3><p>Drop files or folders anywhere, or use Add files.</p></div><div class="vault-storage">0 files saved · 0 B kept in Yz Vault</div></div></div></section>
 <section class="wrap section reveal" id="features"><div class="section-head"><div class="kicker">MADE TO FEEL SIMPLE</div><h2>Your files, without the mess.</h2><p>Everything you need to keep your digital space organized.</p></div><div class="features"><article class="feature"><div class="ficon">↗</div><h3>Drop it in</h3><p>Drag and drop files or entire folders into your vault. Saving things feels effortless.</p></article><article class="feature"><div class="ficon">▤</div><h3>Preview in place</h3><p>Open previews for images, video, audio, PDFs and text without hunting for another app.</p></article><article class="feature"><div class="ficon">⌁</div><h3>Pick up where you left off</h3><p>Your saved files stay there when you close the app and come back later.</p></article></div></section>
 <section class="wrap section reveal" id="download"><div class="downloadbox"><div class="kicker">GET STARTED</div><h2>Your vault is one click away.</h2><p>Download the latest Windows installer. This page checks GitHub releases automatically, so the button stays up to date when a new version is published.</p><div class="release-row"><span class="status">● Latest release</span><span>·</span><strong id="version">Checking version…</strong></div><a class="btn primary" id="downloadBtn" href="https://github.com/YzSkyy/Yz-Vault/releases/latest" target="_blank" rel="noreferrer">↓ &nbsp; <span id="buttonText">Get latest version</span></a><div class="download-meta" id="downloadMeta" aria-live="polite">Connecting to GitHub…</div></div></section></main>
 <footer class="wrap footer"><span>© <span id="year"></span> Yz Vault. Made with care.</span><span><a href="https://github.com/YzSkyy/Yz-Vault">GitHub</a> · <a href="https://github.com/YzSkyy/Yz-Vault/releases">All releases</a></span></footer>
 <script>
-const API='https://api.github.com/repos/YzSkyy/Yz-Vault/releases/latest',versionEl=document.getElementById('version'),button=document.getElementById('downloadBtn'),buttonText=document.getElementById('buttonText'),meta=document.getElementById('downloadMeta');document.getElementById('year').textContent=new Date().getFullYear();
+
+/* Turn on the seasonal look until the expiry date; then the original theme returns automatically. */
+const christmasUntil = new Date('2027-01-05T00:00:00').getTime();
+const isChristmasSeason = Date.now() < christmasUntil;
+if (isChristmasSeason) {
+  document.body.classList.add('christmas');
+  const snow = document.getElementById('snow-layer');
+  if (snow && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    for (let i = 0; i < 64; i++) {
+      const flake = document.createElement('i');
+      flake.className = 'snowflake';
+      flake.style.setProperty('--x', (Math.random() * 100) + 'vw');
+      flake.style.setProperty('--size', (2 + Math.random() * 5) + 'px');
+      flake.style.setProperty('--opacity', (0.35 + Math.random() * 0.6).toFixed(2));
+      flake.style.setProperty('--blur', (Math.random() * 1.2) + 'px');
+      flake.style.setProperty('--duration', (8 + Math.random() * 13) + 's');
+      flake.style.setProperty('--delay', (-Math.random() * 20) + 's');
+      flake.style.setProperty('--drift', ((Math.random() - 0.5) * 100) + 'px');
+      snow.appendChild(flake);
+    }
+  }
+}
+\nconst API='https://api.github.com/repos/YzSkyy/Yz-Vault/releases/latest',versionEl=document.getElementById('version'),button=document.getElementById('downloadBtn'),buttonText=document.getElementById('buttonText'),meta=document.getElementById('downloadMeta');document.getElementById('year').textContent=new Date().getFullYear();
 async function loadLatestRelease(){try{const response=await fetch(API,{headers:{'Accept':'application/vnd.github+json'}});if(!response.ok)throw Error('GitHub returned '+response.status);const release=await response.json();if(release.draft||release.prerelease)throw Error('No stable release available.');const assets=release.assets||[],installer=assets.find(a=>/\.exe$/i.test(a.name))||assets.find(a=>/\.msi$/i.test(a.name))||assets.find(a=>/setup|installer/i.test(a.name));versionEl.textContent=release.tag_name||release.name||'Latest';if(installer){button.href=installer.browser_download_url;button.removeAttribute('target');buttonText.textContent='Download for Windows';meta.textContent=installer.name+' · '+(installer.size/1048576).toFixed(1)+' MB · '+installer.download_count.toLocaleString()+' downloads'}else{button.href=release.html_url||'https://github.com/YzSkyy/Yz-Vault/releases/latest';button.target='_blank';buttonText.textContent='View latest release';meta.textContent='No Windows installer asset found. Open the release to see available files.'}}catch(e){versionEl.textContent='Latest release';button.href='https://github.com/YzSkyy/Yz-Vault/releases/latest';button.target='_blank';buttonText.textContent='Open GitHub releases';meta.textContent='Could not load release details. You can still download from GitHub.';meta.classList.add('error')}}loadLatestRelease();
 const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
 </script></body></html>
