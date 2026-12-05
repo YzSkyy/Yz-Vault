@@ -5,7 +5,7 @@ A smooth, animated desktop app for keeping your files and folders in one place. 
 ## How to use it
 
 You only need the set up file .  no code to run.
-
+[ also you can download the file from https://yzskyy.github.io/Yz-Vault/ ]
 1. Get the file `Yz Vault Setup 1.0.0`.
 2. Double-click it.
 3. If Windows says "protected your PC", click **More info**, then **Run anyway**. This only shows up because the app isn't signed.
